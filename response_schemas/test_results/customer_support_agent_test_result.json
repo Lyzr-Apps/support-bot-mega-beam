@@ -1,0 +1,27 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "696113825e0239738a838e7a",
+  "test_message": "Do you offer student discounts? I'm a college student and would love to use your service but it's a bit out of my budget.",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-09T14:42:12.733368",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "Thank you for your interest in our service and for reaching out about student discounts! Based on the information currently available, I wasn't able to find any details regarding a student discount. However, we understand budgeting is important for students, and we appreciate you considering our service. If you'd like, I can check if there are any ongoing promotions or alternative options that might help. Please let me know if you'd like further assistance or more details about potential offers.",
+      "sources": [],
+      "confidence": 0.95,
+      "follow_up_suggestions": [
+        "Are there any other discounts or promotions currently available?",
+        "Can you provide more information about student pricing or payment plans?"
+      ],
+      "needs_escalation": false
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-18T14:09:01Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"Thank you for your interest in our service and for reaching out about student discounts! Based on the information currently available, I wasn't able to find any details regarding a student discount. However, we understand budgeting is important for students, and we appreciate you considering our service. If you'd like, I can check if there are any ongoing promotions or alternative options that might help. Please let me know if you'd like further assistance or more details about potential offers.\",\n    \"sources\": [],\n    \"confidence\": 0.95,\n    \"follow_up_suggestions\": [\n      \"Are there any other discounts or promotions currently available?\",\n      \"Can you provide more information about student pricing or payment plans?\"\n    ],\n    \"needs_escalation\": false\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Support Agent\",\n    \"timestamp\": \"2024-06-18T14:09:01Z\"\n  }\n}"
+}

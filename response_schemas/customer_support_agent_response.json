@@ -1,0 +1,62 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "696113825e0239738a838e7a",
+  "agent_purpose": "research",
+  "description": "Customer support responses with answers from knowledge base, sources, confidence scores, follow-up suggestions, and escalation flags",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "follow_up_suggestions": [
+        "string"
+      ],
+      "needs_escalation": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "Thank you for your interest in our service and for reaching out about student discounts! Based on the information currently available, I wasn't able to find any details regarding a student discount. However, we understand budgeting is important for students, and we appreciate you considering our service. If you'd like, I can check if there are any ongoing promotions or alternative options that might help. Please let me know if you'd like further assistance or more details about potential offers.",
+      "sources": [],
+      "confidence": 0.95,
+      "follow_up_suggestions": [
+        "Are there any other discounts or promotions currently available?",
+        "Can you provide more information about student pricing or payment plans?"
+      ],
+      "needs_escalation": false
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-18T14:09:01Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-09T14:42:12.734860",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "Thank you for your interest in our service and for reaching out about student discounts! Based on the information currently available, I wasn't able to find any details regarding a student discount. However, we understand budgeting is important for students, and we appreciate you considering our service. If you'd like, I can check if there are any ongoing promotions or alternative options that might help. Please let me know if you'd like further assistance or more details about potential offers.",
+      "sources": [],
+      "confidence": 0.95,
+      "follow_up_suggestions": [
+        "Are there any other discounts or promotions currently available?",
+        "Can you provide more information about student pricing or payment plans?"
+      ],
+      "needs_escalation": false
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-18T14:09:01Z"
+    }
+  },
+  "test_passed": true
+}
